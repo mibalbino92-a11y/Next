@@ -23,3 +23,5 @@ Referência de estilo enviada por Marcus em 27/12/2026: história animada com um
 - Revisar o código antes de executar; não instalar nada sem necessidade.
 - Adaptar ao padrão NextPlayer: título amarelo, legendas grandes, escolha 1/2, CTA, máximo 5 hashtags, aprovação de Marcus antes de postar.
 - Comando próprio já criado: `/cidade-regra [regra da cidade]`.
+
+Decisão de Marcus (27/12/2026): usar esse modelo de animação com temas diferentes dos da referência; o tema atual é futebol, começando pela Parte 2 do goleiro.
