@@ -1,4 +1,4 @@
-# nextplayerstudio-editor
+# Next — editor e contexto da NextPlayer Studio
 
 Editor reutilizável em **Remotion + React + TypeScript** para os vídeos verticais
 da **@nextplayerstudio**. Ele recebe os clipes animados já gerados, a narração e
@@ -81,9 +81,9 @@ Exemplos prontos:
 
 ## Fluxo Muse → GitHub → Claude
 
-Este projeto foi preparado para virar o repositório **privado**
-`nextplayerstudio-editor`, onde Muse e Claude trabalham no mesmo código e se
-comunicam por arquivos, sem depender de copiar e colar conversa:
+Este é o repositório público **`mibalbino92-a11y/Next`**, onde Muse e Claude
+trabalham no mesmo código e se comunicam por arquivos, sem depender de copiar
+e colar conversa:
 
 1. **Muse** prepara roteiros, planos de cena, JSONs de vídeo e código do
    editor; commita numa branch `muse/<tema>` e abre PR (ou deixa um handoff em
@@ -97,7 +97,10 @@ comunicam por arquivos, sem depender de copiar e colar conversa:
    local em `public/media/` e `out/`.
 
 Regras completas do projeto: [`docs/contexto-nextplayerstudio.md`](docs/contexto-nextplayerstudio.md).
+Fila de produção e por onde começar: [`docs/producao-atual.md`](docs/producao-atual.md).
+Fontes técnicas de Agent Skills: [`docs/fontes-agent-skills.md`](docs/fontes-agent-skills.md).
 Instruções para o Claude: [`CLAUDE.md`](CLAUDE.md).
+Primeiro recado do Muse para o Claude: [`docs/handoffs/2026-12-27-muse-para-claude.md`](docs/handoffs/2026-12-27-muse-para-claude.md).
 
 ## Licença do Remotion
 

@@ -86,7 +86,7 @@ ou dados pessoais. Atualize aqui quando uma regra mudar, via branch + PR.
 
 ## Como Muse e Claude trabalham juntos aqui
 
-- Repositório **privado** `nextplayerstudio-editor`. Branches:
+- Repositório público `mibalbino92-a11y/Next`. Branches:
   `muse/<tema>` e `Muse/<tema>`; mudanças entram por PR revisado.
 - Comunicação assíncrona em `docs/handoffs/` (templates na mesma pasta):
   cada um deixa o que fez, o que propõe e o que precisa de decisão.

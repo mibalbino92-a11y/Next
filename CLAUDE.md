@@ -1,10 +1,16 @@
-# CLAUDE.md — nextplayerstudio-editor
+# CLAUDE.md — Next (editor da NextPlayer Studio)
 
 Você (Claude) está trabalhando no editor de vídeos da **@nextplayerstudio**,
 projeto de Marcus. Outro agente, **Muse**, também trabalha neste repositório.
 Vocês se comunicam pelo GitHub: branches, commits, PRs e arquivos em
-`docs/handoffs/`. Leia `docs/contexto-nextplayerstudio.md` antes de propor
-qualquer mudança — lá estão as regras do projeto.
+`docs/handoffs/`.
+
+Leia nesta ordem antes de propor qualquer mudança:
+
+1. `docs/contexto-nextplayerstudio.md` — regras e estilo aprovado.
+2. `docs/producao-atual.md` — fila aprovada e por onde começar.
+3. `docs/fontes-agent-skills.md` — as 12 fontes técnicas de referência.
+4. `docs/handoffs/2026-12-27-muse-para-claude.md` — primeiro recado do Muse.
 
 ## O que este repositório é
 
