@@ -1,0 +1,40 @@
+{
+  "audioSrc": null,
+  "captions": [
+    { "startInSeconds": 0.0, "endInSeconds": 2.0, "text": "As luvas apagaram no último pênalti." },
+    { "startInSeconds": 2.0, "endInSeconds": 4.0, "text": "E as chuteiras dele começaram a brilhar." },
+    { "startInSeconds": 4.0, "endInSeconds": 6.2, "text": "Eu tirei uma luva..." },
+    { "startInSeconds": 6.2, "endInSeconds": 9.0, "text": "E ouvi a torcida prender a respiração." },
+    { "startInSeconds": 9.0, "endInSeconds": 10.7, "text": "Ele correu..." },
+    { "startInSeconds": 10.7, "endInSeconds": 14.0, "text": "E mudou o chute no último segundo." },
+    { "startInSeconds": 14.0, "endInSeconds": 15.7, "text": "Eu voei no instinto." },
+    { "startInSeconds": 15.7, "endInSeconds": 20.0, "text": "Defendi com a mão nua!" },
+    { "startInSeconds": 20.0, "endInSeconds": 21.8, "text": "Mas quando olhei pra baixo..." },
+    { "startInSeconds": 21.8, "endInSeconds": 25.0, "text": "O brilho tinha passado pras minhas chuteiras." },
+    { "startInSeconds": 25.0, "endInSeconds": 27.0, "text": "Agora, cada passo meu mostra o próximo lance." },
+    { "startInSeconds": 27.0, "endInSeconds": 29.0, "text": "E o próximo jogo... é contra ele de novo." }
+  ],
+  "choices": ["Usar as chuteiras do futuro", "Jogar sem nenhum poder"],
+  "choicesStartInSeconds": 29,
+  "coverImageSrc": "examples/goleiro-capa.svg",
+  "coverSubtitle": "ANIMATIC DE REFERÊNCIA · RASCUNHO",
+  "ctaStartInSeconds": 32,
+  "ctaText": "RASCUNHO — Quer a PARTE 3? Compartilha e comenta PARTE 3! Salva e segue a conta. Manda pra quem joga no gol.",
+  "hashtags": ["#futebol", "#goleiro", "#animação", "#fantasia", "#historia"],
+  "postCaption": "RASCUNHO DE REFERÊNCIA — NÃO É O VÍDEO FINAL.\n\nAs luvas apagaram… então eu defendi com a mão nua. O brilho passou pras minhas chuteiras.\n\nEscolha: 1 Usar as chuteiras do futuro / 2 Jogar sem nenhum poder.\n\nQuer a PARTE 3? Comenta PARTE 3 e manda pra quem joga no gol.",
+  "scenes": [
+    { "durationInSeconds": 4, "label": "RASCUNHO: cena 1 — conflito, luvas apagadas e chuteiras do batedor brilhando", "src": "examples/goleiro-capa.svg", "type": "image" },
+    { "durationInSeconds": 5, "label": "RASCUNHO: cena 2 — goleiro tira a luva direita; sem áudio", "src": "examples/goleiro-capa.svg", "type": "image" },
+    { "durationInSeconds": 5, "label": "RASCUNHO: cena 3 — batedor muda o chute; sem áudio", "src": "examples/goleiro-capa.svg", "type": "image" },
+    { "durationInSeconds": 6, "label": "RASCUNHO: cena 4 — defesa com a mão direita nua; sem áudio", "src": "examples/goleiro-capa.svg", "type": "image" },
+    { "durationInSeconds": 5, "label": "RASCUNHO: cena 5 — brilho transfere para as chuteiras; sem áudio", "src": "examples/goleiro-capa.svg", "type": "image" },
+    { "durationInSeconds": 9, "label": "RASCUNHO: cena 6 — próximo jogo, escolha 1/2 e CTA; sem áudio", "src": "examples/goleiro-capa.svg", "type": "image" }
+  ],
+  "style": { "accentColor": "#FFD400", "captionColor": "#FFFFFF" },
+  "title": "ANIMATIC DE REFERÊNCIA\nRASCUNHO — NÃO É FINAL",
+  "titleDurationInSeconds": 34,
+  "totalDurationInSeconds": 34,
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+}
