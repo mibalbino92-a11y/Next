@@ -1,0 +1,40 @@
+{
+  "audioSrc": "media/goleiro-parte2/narracao.mp3",
+  "captions": [
+    { "startInSeconds": 0.0, "endInSeconds": 2.0, "text": "As luvas apagaram no último pênalti." },
+    { "startInSeconds": 2.0, "endInSeconds": 4.0, "text": "E as chuteiras dele começaram a brilhar." },
+    { "startInSeconds": 4.0, "endInSeconds": 6.2, "text": "Eu tirei uma luva..." },
+    { "startInSeconds": 6.2, "endInSeconds": 9.0, "text": "E ouvi a torcida prender a respiração." },
+    { "startInSeconds": 9.0, "endInSeconds": 10.7, "text": "Ele correu..." },
+    { "startInSeconds": 10.7, "endInSeconds": 14.0, "text": "E mudou o chute no último segundo." },
+    { "startInSeconds": 14.0, "endInSeconds": 15.7, "text": "Eu voei no instinto." },
+    { "startInSeconds": 15.7, "endInSeconds": 20.0, "text": "Defendi com a mão nua!" },
+    { "startInSeconds": 20.0, "endInSeconds": 21.8, "text": "Mas quando olhei pra baixo..." },
+    { "startInSeconds": 21.8, "endInSeconds": 25.0, "text": "O brilho tinha passado pras minhas chuteiras." },
+    { "startInSeconds": 25.0, "endInSeconds": 27.0, "text": "Agora, cada passo meu mostra o próximo lance." },
+    { "startInSeconds": 27.0, "endInSeconds": 29.0, "text": "E o próximo jogo... é contra ele de novo." }
+  ],
+  "choices": ["Usar as chuteiras do futuro", "Jogar sem nenhum poder"],
+  "choicesStartInSeconds": 29,
+  "coverImageSrc": "examples/goleiro-capa.svg",
+  "coverSubtitle": "DEFENDI O PÊNALTI SEM LUVAS?!",
+  "ctaStartInSeconds": 32,
+  "ctaText": "Quer a PARTE 3? Compartilha e comenta PARTE 3! Salva e segue a conta. Manda pra quem joga no gol.",
+  "hashtags": ["#futebol", "#goleiro", "#animação", "#fantasia", "#historia"],
+  "postCaption": "As luvas apagaram… então eu defendi com a mão nua 🧤⚡\n\nMas o brilho não sumiu: passou pras minhas chuteiras. Agora cada passo mostra o próximo lance — e o próximo jogo é contra ele de novo.\n\nO que você faria? 👇\n1️⃣ Usar as chuteiras do futuro\n2️⃣ Jogar sem nenhum poder\nComenta 1 ou 2!\n\nQuer a PARTE 3? Comenta PARTE 3 e compartilha — manda pra quem joga no gol! Salva pra ver depois e segue a @nextplayerstudio.",
+  "scenes": [
+    { "durationInSeconds": 4, "label": "Cena 1 — luvas apagam e chuteiras do batedor brilham", "src": "media/goleiro-parte2/cena1.mp4", "type": "video" },
+    { "durationInSeconds": 5, "label": "Cena 2 — goleiro tira a luva direita", "src": "media/goleiro-parte2/cena2.mp4", "type": "video" },
+    { "durationInSeconds": 5, "label": "Cena 3 — batedor muda o chute no último segundo", "src": "media/goleiro-parte2/cena3.mp4", "type": "video" },
+    { "durationInSeconds": 6, "label": "Cena 4 — defesa com a mão direita nua", "src": "media/goleiro-parte2/cena4.mp4", "type": "video" },
+    { "durationInSeconds": 5, "label": "Cena 5 — brilho transfere para as chuteiras do goleiro", "src": "media/goleiro-parte2/cena5.mp4", "type": "video" },
+    { "durationInSeconds": 9, "label": "Cena 6 — pegadas futuras, escolha e CTA", "src": "media/goleiro-parte2/cena6.mp4", "type": "video" }
+  ],
+  "style": { "accentColor": "#FFD400", "captionColor": "#FFFFFF" },
+  "title": "DEFENDI O PÊNALTI\nSEM LUVAS?!",
+  "titleDurationInSeconds": 4,
+  "totalDurationInSeconds": 34,
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+}
