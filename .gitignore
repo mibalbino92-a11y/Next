@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+out/
+dist/
+.remotion/
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# Mídia local pesada (clipes, narrações, renders) — não vai pro GitHub
+public/media/*
+!public/media/README.md
+*.mp4
+*.mov
+*.mp3
+*.wav
+
+# Sistema/editor
+.DS_Store
+*.log
