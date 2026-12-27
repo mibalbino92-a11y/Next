@@ -1,7 +1,8 @@
 import {readFileSync, readdirSync} from 'node:fs';
 import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
 
-const examplesDir = new URL('../examples', import.meta.url).pathname;
+const examplesDir = fileURLToPath(new URL('../examples', import.meta.url));
 let failed = false;
 
 for (const file of readdirSync(examplesDir).filter((f) => f.endsWith('.json'))) {
